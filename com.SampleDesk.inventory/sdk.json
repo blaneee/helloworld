@@ -1,0 +1,15 @@
+{
+  "ldp": "sgame/",
+  "tracking": [],
+  "email": "VN",
+  "s3URL": "gem",
+  "firebase": {
+    "apiKey": "AIzaSyB2AvkbpUNvziL5pYZqcLIkJimYio1xvTg",
+    "gcmSenderId": "298287567012",
+    "bundleId": "com.SampleDesk.inventory",
+    "projectId": "n-allapp",
+    "storageBucket": "n-allapp.firebasestorage.app",
+    "googleAppId": "1:298287567012:ios:e34f27991b712707311631",
+    "isAnalyticsEnabled": true
+  }
+}
